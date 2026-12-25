@@ -3,11 +3,11 @@
 ## System Requirements
 
 - **Operating System**: Linux Ubuntu 22.04.5
-- **Python Version**: 3.10
+- **Python Version**: 3.11
 - **Anaconda**: Installed
 - **PyTorch Version**: 2.5.1
 - **CUDA Version**: 12.4
-- **Other Packages**: pandas, numpy, einops, albumentations, imbalanced-learn, optuna, scipy, tqdm, etc.
+- **Other Packages**: albumentations, einops, matplotlib, numpy, opencv-python, optuna, pandas, seaborn, tqdm
 
 ## How to Run
 
@@ -26,7 +26,7 @@ Install the required Python packages in the activated Conda environment:
 
 #### Install Basic Packages
 ```bash
-conda install pandas numpy scikit-learn scipy tqdm -y
+conda install pandas numpy tqdm -y
 ```
 
 #### Install PyTorch
@@ -36,7 +36,7 @@ conda install pytorch torchvision torchaudio pytorch-cuda=12.4 -c pytorch -c nvi
 
 #### Install Other Required Packages
 ```bash
-pip install imbalanced-learn optuna
+pip install albumentations einops matplotlib opencv-python optuna seaborn
 ```
 
 ### 3. Dataset
@@ -60,10 +60,11 @@ The folder structure should be as follows:
 project_directory/
 ├── model_13.ipynb
 ├── archive/
-│   ├── train_512
-│   ├── train_mask_512
-│   └── val_512
-│   └── val_mask_512
+│   └── BCSS_512/
+│       ├── train_512
+│       ├── train_mask_512
+│       ├── val_512
+│       └── val_mask_512
 └── bcss_dataset.py
 ```
 
